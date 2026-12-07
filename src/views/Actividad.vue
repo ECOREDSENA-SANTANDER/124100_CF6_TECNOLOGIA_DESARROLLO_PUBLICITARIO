@@ -33,7 +33,7 @@ export default {
           barajarRespuestas: true,
           opciones: [
             { id: 'a', texto: 'Publicidad exterior', esCorrecta: false },
-            { id: 'b', texto: 'Endomarketing', esCorrecta: true },
+            { id: 'b', texto: '<em>Endomarketing</em>', esCorrecta: true },
             { id: 'c', texto: 'Distribución comercial', esCorrecta: false },
             {
               id: 'd',
@@ -49,7 +49,7 @@ export default {
         {
           id: 2,
           texto:
-            '¿Qué propósito cumple el endomarketing respecto a los colaboradores?',
+            '¿Qué propósito cumple el <em>endomarketing</em> respecto a los colaboradores?',
           imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [

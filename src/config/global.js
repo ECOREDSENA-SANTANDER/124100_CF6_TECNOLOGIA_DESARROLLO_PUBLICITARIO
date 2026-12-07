@@ -1,6 +1,6 @@
 export default {
   global: {
-    Name: 'Plan de <i>Endomarketing</i>',
+    Name: 'Plan de <i>endomarketing</i>',
     Description:
       '“El <i>marketing</i>, llevado al interior de la empresa, <i>marketing</i> de adentro hacia más adentro de la organización”, de esta forma se podría definir el <i>endomarketing</i>; sin embargo, en el presente componente, se ahondará desde el punto de vista de la comunicación interna, tratando de enfocarse en las relaciones que pueden existir entre los diferentes actores de una empresa.',
     imagenBannerPrincipal: require('@/assets/curso/portada/banner-princiapal.png'),
@@ -135,7 +135,7 @@ export default {
     },
     {
       referencia:
-        'Davara, A. M. (1992). Estrategias de Comunicación en Marketing. Edit. DOSSAT S.A.',
+        'Davara, A. M. (1992). Estrategias de Comunicación en <i>Marketing</i>. Edit. DOSSAT S.A.',
       link: '',
     },
     {
@@ -145,7 +145,7 @@ export default {
     },
     {
       referencia:
-        'Téllez, J. C. (2017). ¿Qué es eso llamado “Endomarketing”? Revista Semana.',
+        'Téllez, J. C. (2017). ¿Qué es eso llamado “<i>Endomarketing</i>”? Revista Semana.',
       link:
         'https://www.dinero.com/opinion/columnistas/articulo/que-es-eso-llamado-endomarketing-por-juan-sanclemente/243285',
     },
@@ -161,14 +161,14 @@ export default {
   ],
   glosario: [
     {
-      termino: 'Afiche (poster)',
+      termino: 'Afiche (póster)',
       significado:
         'Es un tipo de aviso que comunica acerca de un evento futuro y que por lo general tiene un tamaño considerable y un concepto creativo para que sea apreciado por el público objetivo.',
     },
     {
       termino: '<i>Banner</i>',
       significado:
-        'Elemento con una imagen o animaciones que se ubica en sitios web, en la mayoría de los casos es con publicidad.',
+        'Elemento con una imagen o animaciones que se ubica en sitios web; en la mayoría de los casos es con publicidad.',
     },
     {
       termino: 'Comunicación integral',
@@ -207,12 +207,13 @@ export default {
       titulo: 'ECOSISTEMA DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Milady Tatiana Villamil Castellanos ',
-          cargo: 'Responsable del ecosistema',
-          centro: 'Dirección General',
+          nombre: 'Claudia Johanna Gómez Pérez',
+          cargo:
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Claudia Johanna Gómez Pérez',
+          nombre: 'Edison Eduardo Mantilla Cuadros',
           cargo: 'Responsable de línea de producción',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -264,8 +265,8 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Leonardo Castellanos Rodriguez',
-          cargo: 'Desarrollador <i>full stack</i>',
+          nombre: 'Lizeth Karina Manchego Suarez',
+          cargo: 'Desarrolladora <i>full stack</i>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {

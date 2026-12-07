@@ -14,7 +14,7 @@
               :style="{'background-image': `url(${require('@/assets/curso/temas/tema3/img01.png')})`}"
             )
             .bloque-texto-g__texto.p-5.mt-4.mb-4
-              p.mb-0 Cuando la empresa es consciente que debe tener claro el sistema de información desde y hacia sus empleados y colaboradores y la importancia que este proceso tiene para el desarrollo de la empresa, es entonces que se debe implementar un plan de comunicación interna; como todo plan debe tener una estructura y una ruta muy bien establecida para generar la mejor calidad de información posible.
+              p.mb-0 Cuando la empresa es consciente de que debe tener claro el sistema de información desde y hacia sus empleados y colaboradores y la importancia que este proceso tiene para el desarrollo de la empresa, es entonces que se debe implementar un plan de comunicación interna; como todo plan, debe tener una estructura y una ruta muy bien establecida para generar la mejor calidad de información posible.
 
       p Un plan de comunicación interna debe integrar los siguientes elementos:
       
@@ -115,7 +115,7 @@
       #t_3_1.titulo-segundo.color-secundario
         h2 3.1 Medios para la comunicación interna
 
-      p El desarrollo de cualquier proceso de comunicación implica la selección e implementación de una plataforma de medios acorde con las características del mercado y en este caso con la infraestructura de la empresa u organización. Siendo así, es importante conocer los medios más adecuados para el desarrollo de la comunicación interna en una empresa, teniendo en cuenta lo descrito por Cuenca y Verazzi (2018):
+      p El desarrollo de cualquier proceso de comunicación implica la selección e implementación de una plataforma de medios acorde con las características del mercado y, en este caso, con la infraestructura de la empresa u organización. Siendo así, es importante conocer los medios más adecuados para el desarrollo de la comunicación interna en una empresa, teniendo en cuenta lo descrito por Cuenca y Verazzi (2018):
 
       .fondo4.p-4
         .row.justify-content-center.align-items-center.mb-5
@@ -125,7 +125,7 @@
                 .row.justify-content-center.align-items-center.p-1
                   .col-lg-7.p-4
                       h4 #[em Intranet]
-                      p Es un canal que poco a poco se ganó un lugar central en el ecosistema de medios, aun con todas las opciones que amenazan su vigencia. La intranet puede dar cabida y facilitar el acceso, incluso cuando estén alojados en otra plataforma, a todos los documentos internos que guían al empleado en su rol y su quehacer: manual de bienvenida, normativa interna, manual de identidad corporativa, directorios, datos útiles, etc. A su vez, facilita el acceso a otros canales con usos diferentes y múltiples herramientas posibles. Dentro de la intranet pueden incorporarse foros y wikis. Los foros representan un buen instrumento de comunicación horizontal y ascendente.
+                      p Es un canal que poco a poco se ganó un lugar central en el ecosistema de medios, aun con todas las opciones que amenazan su vigencia. La intranet puede dar cabida y facilitar el acceso, incluso cuando estén alojados en otra plataforma, a todos los documentos internos que guían al empleado en su rol y su quehacer: manual de bienvenida, normativa interna, manual de identidad corporativa, directorios, datos útiles, etc. A su vez, facilita el acceso a otros canales con usos diferentes y múltiples herramientas posibles. Dentro de la #[em intranet] pueden incorporarse foros y #[em wikis]. Los foros representan un buen instrumento de comunicación horizontal y ascendente.
                   .col-lg-5.p-4.col-sm-8
                     img(src='@/assets/curso/temas/tema3/img2.png')
                 
@@ -139,7 +139,7 @@
                 .row.justify-content-center.align-items-center.p-1
                   .col-lg-7.p-4
                       h4 #[em Mailing]
-                      p Es uno de los canales preferidos, posiblemente por su simplicidad y su carácter de índole pasiva de cara al lector: no se requiere nada, el correo electrónico simplemente aparece en cada bandeja de entrada. No hay que buscar información, la información llega y esto, en ciertas culturas corporativas, puede ser útil. La recomendación es que los correos electrónicos formales estén formateados y enviados desde una plataforma de #[em e-mail marketing] que arroje indicadores.
+                      p Es uno de los canales preferidos, posiblemente por su simplicidad y su carácter de índole pasiva de cara al lector: no se requiere nada, el correo electrónico simplemente aparece en cada bandeja de entrada. No hay que buscar información; la información llega y esto, en ciertas culturas corporativas, puede ser útil. La recomendación es que los correos electrónicos formales estén formateados y enviados desde una plataforma de #[em e-mail marketing] que arroje indicadores.
                   .col-lg-5.p-4.col-sm-8
                     img(src='@/assets/curso/temas/tema3/img4.png')
 
@@ -161,14 +161,14 @@
                 .row.justify-content-center.align-items-center.p-1
                   .col-lg-7.p-4
                       h4 Redes sociales corporativas: 
-                      p Son plataformas cada vez más utilizada y donde tienen mayor éxito de adhesión es en las empresas más flexibles, horizontales o con metodologías ágiles. La principal ventaja como herramienta de comunicación es la multidireccionalidad, la inmediatez y la posibilidad que brinda de generar redes de trabajo que permiten interacción laboral, social y lúdica. Además, estas redes no solo permitirían mejorar resultados, sino que podrían impactar positivamente en las relaciones y en el clima laboral. Ahora bien, lo que permite, en definitiva, es comunicarse, cooperar y crear comunidad.
+                      p Son plataformas cada vez más utilizadas y donde tienen mayor éxito de adhesión las empresas más flexibles, horizontales o con metodologías ágiles. La principal ventaja como herramienta de comunicación es la multidireccionalidad, la inmediatez y la posibilidad que brinda de generar redes de trabajo que permiten interacción laboral, social y lúdica. Además, estas redes no solo permitirían mejorar resultados, sino que podrían impactar positivamente en las relaciones y en el clima laboral. Ahora bien, lo que permite, en definitiva, es comunicarse, cooperar y crear comunidad.
                   .col-lg-5.p-4.col-sm-8
                     img(src='@/assets/curso/temas/tema3/img7.png')
 
                 .row.justify-content-center.align-items-center.p-1
                   .col-lg-7.p-4
                       h4 Reuniones informativas
-                      p Son muy eficaces en términos comunicativos; después de todo, no es lo mismo leer o escuchar, que vivir algo en carne propia. Podría tratarse de reuniones de carácter general, eventos o bien de reuniones más reducidas. Incluso aquellas otras en las que la transmisión de los mensajes se realiza mediante la interlocución directa, propia de los sistemas de comunicación descendente. En la nueva era de la información, este tipo de reuniones se están desarrollando a través de plataformas #[em webinar] que permiten conectar a grupos amplios de personas en el tiempo real en que se encuentren en cualquier lugar del mundo.
+                      p Son muy eficaces en términos comunicativos; después de todo, no es lo mismo leer o escuchar que vivir algo en carne propia. Podría tratarse de reuniones de carácter general, eventos o bien de reuniones más reducidas. Incluso aquellas otras en las que la transmisión de los mensajes se realiza mediante la interlocución directa, propia de los sistemas de comunicación descendente. En la nueva era de la información, este tipo de reuniones se esta desarrollando a través de plataformas #[i webinar] que permiten conectar a grupos amplios de personas en el tiempo real en que se encuentren en cualquier lugar del mundo.
                   .col-lg-5.p-4.col-sm-8
                     img(src='@/assets/curso/temas/tema3/img5.png')
         

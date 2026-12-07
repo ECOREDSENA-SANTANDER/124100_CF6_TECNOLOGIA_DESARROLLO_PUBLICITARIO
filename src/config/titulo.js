@@ -1,1 +1,1 @@
-module.exports = 'Plan de Endomarketing'
+module.exports = 'Plan de endomarketing'
