@@ -16,488 +16,453 @@ export default {
     ActividadController,
   },
   data: () => ({
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: require('@/assets/actividad/imagen5.png'),
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
-    },
     cuestionario: {
       tema: 'Nombre del CF',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión del <em>endomarketing</em>, la comunicación interna, sus públicos, mensajes, rutas, obstáculos y elementos del plan de comunicación interna.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una empresa busca que sus empleados recomienden voluntariamente sus productos. ¿Qué estrategia debe fortalecer?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Publicidad exterior', esCorrecta: false },
+            { id: 'b', texto: 'Endomarketing', esCorrecta: true },
+            { id: 'c', texto: 'Distribución comercial', esCorrecta: false },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Investigación de consumidores',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            '¿Qué propósito cumple el endomarketing respecto a los colaboradores?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Ampliar la cobertura de ventas externas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Incrementar la frecuencia de anuncios externos.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Identificar competidores directos.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Fortalecer el sentido de pertenencia.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Una organización divulga manuales que explican las responsabilidades de cada cargo. ¿Qué enfoque de comunicación interna aplica?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Funciones de los cargos.', esCorrecta: true },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Entrega de valor al mercado.',
               esCorrecta: false,
             },
-            {
-              id: 'c',
-              texto: 'Para agregar nuevas capas.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
-            },
+            { id: 'c', texto: 'Bienestar institucional.', esCorrecta: false },
+            { id: 'd', texto: 'Promoción externa.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Una empresa explica a sus empleados por qué los clientes prefieren sus servicios. ¿Qué enfoque desarrolla?',
+          imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Administración de formatos.',
               esCorrecta: false,
             },
-            {
-              id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
+            { id: 'b', texto: 'Funciones de los cargos.', esCorrecta: false },
             {
               id: 'c',
-              texto: '<em>Board</em>',
+              texto: 'Entrega de valor al mercado.',
               esCorrecta: true,
             },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
+            { id: 'd', texto: 'Bienestar institucional.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
+          texto:
+            '¿Qué acción corresponde al enfoque institucional de la comunicación interna?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'Explicar las ventajas comerciales del producto.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'Divulgar los programas de bienestar empresarial.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Describir las tareas específicas de un vendedor.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Analizar los hábitos de compra de clientes.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
+            'Un proveedor utiliza elementos de la marca en sus actividades. ¿Cómo debe considerarse en la comunicación interna?',
+          imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'Como consumidor final exclusivamente.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
+              texto: 'Como competidor de la organización.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Como integrante de la junta directiva.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
+              texto:
+                'Como colaborador externo vinculado a la identidad corporativa.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
+            'Un supervisor participa también en el grupo deportivo de la empresa. ¿Qué característica del público interno representa?',
+          imagen: require('@/assets/actividad/imagen7.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Multifuncional.', esCorrecta: true },
+            { id: 'b', texto: 'Dinámico.', esCorrecta: false },
+            { id: 'c', texto: 'Heterogéneo.', esCorrecta: false },
+            { id: 'd', texto: 'Interconectado.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
+            'Un equipo cambia de integrantes y modifica sus comportamientos con el tiempo. ¿Qué característica presenta?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Multifuncional.', esCorrecta: false },
+            { id: 'b', texto: 'Heterogéneo.', esCorrecta: false },
+            { id: 'c', texto: 'Dinámico.', esCorrecta: true },
+            { id: 'd', texto: 'Interconectado.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto:
+            'La empresa comunica un nuevo procedimiento para registrar pedidos. ¿Qué tipo de comunicación emplea?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Corporativa.', esCorrecta: false },
+            { id: 'b', texto: 'Operativa.', esCorrecta: true },
+            { id: 'c', texto: 'Publicitaria externa.', esCorrecta: false },
+            { id: 'd', texto: 'Comercial externa.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            'El equipo de comunicaciones prepara una pieza sobre el aniversario de la empresa y su cultura. ¿Qué tipo de comunicación desarrolla?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Operativa.', esCorrecta: false },
+            { id: 'b', texto: 'Financiera externa.', esCorrecta: false },
+            { id: 'c', texto: 'Comercial externa.', esCorrecta: false },
+            { id: 'd', texto: 'Corporativa.', esCorrecta: true },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            'Se debe informar a toda la organización sobre una norma de aplicación común. ¿Qué clase de mensaje corresponde?',
+          imagen: require('@/assets/actividad/imagen1.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'General.', esCorrecta: true },
+            { id: 'b', texto: 'Segmentado por cargo.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'Segmentado por departamento.',
+              esCorrecta: false,
+            },
+            { id: 'd', texto: 'Individual.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 12,
+          texto:
+            'Una capacitación está dirigida únicamente al equipo de logística. ¿Qué clase de mensaje debe utilizarse?',
           imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'General para toda la empresa.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'General para todos los colaboradores.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: 'Segmentado para el área de logística.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: 'General para todos los departamentos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 12,
-          texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Los operarios presentan propuestas de mejora a la gerencia. ¿Qué ruta sigue la información?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Horizontal.', esCorrecta: false },
+            { id: 'b', texto: 'Ascendente.', esCorrecta: true },
+            { id: 'c', texto: 'Descendente.', esCorrecta: false },
+            { id: 'd', texto: 'Externa.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Dos coordinadores del mismo nivel jerárquico acuerdan cambios en un proceso. ¿Qué ruta utilizan?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
+            { id: 'a', texto: 'Descendente.', esCorrecta: false },
+            { id: 'b', texto: 'Ascendente.', esCorrecta: false },
+            { id: 'c', texto: 'Externa.', esCorrecta: false },
+            { id: 'd', texto: 'Horizontal.', esCorrecta: true },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'La dirección comunica nuevas disposiciones a los trabajadores. ¿Qué ruta de información aplica?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Descendente.', esCorrecta: true },
+            { id: 'b', texto: 'Horizontal.', esCorrecta: false },
+            { id: 'c', texto: 'Ascendente.', esCorrecta: false },
+            { id: 'd', texto: 'Externa.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            'Los empleados pierden interés debido al envío excesivo de comunicados. ¿Qué obstáculo se presenta?',
+          imagen: require('@/assets/actividad/imagen6.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Falta de recursos técnicos.',
+              esCorrecta: false,
             },
+            { id: 'b', texto: 'Ausencia de indicadores.', esCorrecta: false },
+            { id: 'c', texto: 'Saturación de mensajes.', esCorrecta: true },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'd',
+              texto: 'Falta de identidad corporativa.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            'Una empresa define las fechas en que difundirá sus mensajes internos. ¿Qué elemento del plan está desarrollando?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Medición.', esCorrecta: false },
+            { id: 'b', texto: 'Programación.', esCorrecta: true },
+            { id: 'c', texto: 'Público objetivo.', esCorrecta: false },
+            { id: 'd', texto: 'Recursos necesarios.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            'El equipo aplica mecanismos de realimentación para determinar si los mensajes fueron comprendidos. ¿Qué elemento del plan ejecuta?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Estrategias.', esCorrecta: false },
+            { id: 'b', texto: 'Áreas.', esCorrecta: false },
+            { id: 'c', texto: 'Mensajes clave.', esCorrecta: false },
+            { id: 'd', texto: 'Medición.', esCorrecta: true },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            'Una fábrica necesita informar a operarios que realizan trabajos manuales y no utilizan computadores durante su jornada. ¿Qué medio es pertinente?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Carteleras.', esCorrecta: true },
+            { id: 'b', texto: 'Intranet.', esCorrecta: false },
+            { id: 'c', texto: 'Correo electrónico', esCorrecta: false },
+            { id: 'd', texto: 'Blog corporativo', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            'La empresa requiere centralizar manuales, directorios y normas internas en una plataforma de consulta. ¿Qué medio debe implementar?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Revista interna impresa.', esCorrecta: false },
+            { id: 'b', texto: 'Reuniones informativas.', esCorrecta: false },
+            { id: 'c', texto: 'Intranet.', esCorrecta: true },
+            { id: 'd', texto: 'Carteleras.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Demuestra comprensión del componente formativo.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Revise los contenidos del componente y realice nuevamente el cuestionario.',
     },
   }),
 }
